@@ -1,0 +1,28 @@
+{
+  "product": "MINDSAI Card News",
+  "cardNews": [
+    {
+      "id": 1,
+      "title": "Card News Title",
+      "date": "2025-02-05T00:00:00.000Z",
+      "length": 0,
+      "useCameraMoving": true,
+      "detailContents": [
+        {
+          "imageNum": 0,
+          "subtitles": [
+            {
+              "subtitle": "자막 상세 내용"
+            }
+          ]
+        }
+      ],
+      "camera_moving": [
+        {
+          "movingTime": 0,
+          "movingDir": "screen"
+        }
+      ]
+    }
+  ]
+}

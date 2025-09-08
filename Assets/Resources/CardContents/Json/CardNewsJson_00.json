@@ -1,0 +1,42 @@
+{
+  "product": "[회복탄력성]-Prototype",
+  "cardNewsData": {
+    "cardSwitchTimeList": [
+      {
+        "cardNum": 0,
+        "switchTime": "00:00:02",
+        "useStopLipSync": false
+      },
+      {
+        "cardNum": 1,
+        "switchTime": "00:00:26",
+        "useStopLipSync": false
+      },
+      {
+        "cardNum": 2,
+        "switchTime": "00:01:23",
+        "useStopLipSync": false
+      },
+      {
+        "cardNum": 3,
+        "switchTime": "00:02:16",
+        "useStopLipSync": false
+      },
+      {
+        "cardNum": 4,
+        "switchTime": "00:03:27",
+        "useStopLipSync": false
+      },
+      {
+        "cardNum": 5,
+        "switchTime": "00:04:50",
+        "useStopLipSync": false
+      },
+      {
+        "cardNum": 6,
+        "switchTime": "00:06:02",
+        "useStopLipSync": false
+      }
+    ]
+  }
+}

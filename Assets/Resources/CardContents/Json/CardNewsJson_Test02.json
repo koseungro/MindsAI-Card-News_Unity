@@ -1,0 +1,17 @@
+{
+  "title": "[무기력, 회피] 아무것도 하고 싶지 않아요",
+  "cardNewsData": {
+    "cardSwitchTimeList": [
+      {
+        "cardNum": 0,
+        "switchTime": "00:00:01",
+        "useStopLipSync": false
+      },
+      {
+        "cardNum": 1,
+        "switchTime": "00:00:08",
+        "useStopLipSync": false
+      }
+    ]
+  }
+}

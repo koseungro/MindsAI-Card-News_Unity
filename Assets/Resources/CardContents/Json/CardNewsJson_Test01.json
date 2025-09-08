@@ -1,0 +1,77 @@
+{
+  "title": "LipSync Stop 반복 테스트",
+  "cardNewsData": {
+    "cardSwitchTimeList": [
+      {
+        "cardNum": 0,
+        "switchTime": "00:00:00",
+        "useStopLipSync": true,
+        "stopLipSyncTimeList": [
+          {
+            "stopTime": "00:00:00",
+            "duration": 5
+          },
+          {
+            "stopTime": "00:00:10",
+            "duration": 6
+          }
+        ]
+      },
+      {
+        "cardNum": 1,
+        "switchTime": "00:01:05",
+        "useStopLipSync": true,
+        "stopLipSyncTimeList": [
+          {
+            "stopTime": "00:01:45",
+            "duration": 10
+          },
+          {
+            "stopTime": "00:02:16",
+            "duration": 13
+          },
+          {
+            "stopTime": "00:02:49",
+            "duration": 8
+          }
+        ]
+      },
+      {
+        "cardNum": 2,
+        "switchTime": "00:03:39",
+        "useStopLipSync": false
+      },
+      {
+        "cardNum": 3,
+        "switchTime": "00:04:47",
+        "useStopLipSync": false
+      },
+      {
+        "cardNum": 4,
+        "switchTime": "00:04:51",
+        "useStopLipSync": false
+      },
+      {
+        "cardNum": 5,
+        "switchTime": "00:05:41",
+        "useStopLipSync": false
+      },
+      {
+        "cardNum": 6,
+        "switchTime": "00:06:40",
+        "useStopLipSync": true,
+        "stopLipSyncTimeList": [
+          {
+            "stopTime": "00:06:44",
+            "duration": 13
+          }
+        ]
+      },
+      {
+        "cardNum": 7,
+        "switchTime": "00:09:41",
+        "useStopLipSync": false
+      }
+    ]
+  }
+}

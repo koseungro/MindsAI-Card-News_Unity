@@ -1,0 +1,79 @@
+{
+  "product": "MINDSAI Card News",
+  "cardNews": {
+    "id": 1,
+    "title": "First Card News",
+    "date": "2025-02-05T00:00:00.000Z",
+    "length": 1000,
+    "useCameraMoving": true,
+    "detailContents": [
+      {
+        "imageNum": 0,
+        "subtitles": [
+          {
+            "subtitle": "자막 0_0"
+          },
+          {
+            "subtitle": "자막 0_1"
+          },
+          {
+            "subtitle": "자막 0_2"
+          }
+        ]
+      },
+      {
+        "imageNum": 1,
+        "subtitles": [
+          {
+            "subtitle": "자막 1_0"
+          },
+          {
+            "subtitle": "자막 1_1"
+          },
+          {
+            "subtitle": "자막 1_2"
+          }
+        ]
+      },
+      {
+        "imageNum": 2,
+        "subtitles": [
+          {
+            "subtitle": "자막 2_0"
+          },
+          {
+            "subtitle": "자막 2_1"
+          },
+          {
+            "subtitle": "자막 2_2"
+          }
+        ]
+      },
+      {
+        "imageNum": 3,
+        "subtitles": [
+          {
+            "subtitle": "자막 3_0"
+          },
+          {
+            "subtitle": "자막 3_1"
+          },
+          {
+            "subtitle": "자막 3_2"
+          }
+        ]
+      }
+    ],
+    "camera_moving": [
+      {
+        "movingTime": 100,
+        "movingDir": "counselor"
+      },
+      {
+        "movingTime": 200,
+        "movingDir": "screen"
+      }
+    ]
+  }
+
+}

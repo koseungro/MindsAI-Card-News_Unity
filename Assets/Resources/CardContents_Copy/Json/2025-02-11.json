@@ -1,0 +1,121 @@
+{
+  "product": "MINDSAI Card News",
+  "cardNews": {
+    "id": 1,
+    "title": "First Card News",
+    "date": "2025-02-10",
+    "length": 1000,
+    "useCameraMoving": true,
+    "detailContents": [
+      {
+        "cardNum": 0,
+        "subtitles": [
+          {
+            "subtitle": "자막 0_0"
+          },
+          {
+            "subtitle": "자막 0_1"
+          },
+          {
+            "subtitle": "자막 0_2"
+          }
+        ]
+      },
+      {
+        "cardNum": 1,
+        "subtitles": [
+          {
+            "subtitle": "자막 1_0"
+          },
+          {
+            "subtitle": "자막 1_1"
+          },
+          {
+            "subtitle": "자막 1_2"
+          }
+        ]
+      },
+      {
+        "cardNum": 2,
+        "subtitles": [
+          {
+            "subtitle": "자막 2_0"
+          },
+          {
+            "subtitle": "자막 2_1"
+          },
+          {
+            "subtitle": "자막 2_2"
+          }
+        ]
+      },
+      {
+        "cardNum": 3,
+        "subtitles": [
+          {
+            "subtitle": "자막 3_0"
+          },
+          {
+            "subtitle": "자막 3_1"
+          },
+          {
+            "subtitle": "자막 3_2"
+          }
+        ]
+      },
+      {
+        "cardNum": 4,
+        "subtitles": [
+          {
+            "subtitle": "자막 4_0"
+          },                  
+          {                   
+            "subtitle": "자막 4_1"
+          },                  
+          {                   
+            "subtitle": "자막 4_2"
+          }
+        ]
+      },
+      {
+        "cardNum": 5,
+        "subtitles": [
+          {
+            "subtitle": "자막 5_0"
+          },
+          {
+            "subtitle": "자막 5_1"
+          },
+          {
+            "subtitle": "자막 5_2"
+          }
+        ]
+      },
+      {
+        "cardNum": 6,
+        "subtitles": [
+          {
+            "subtitle": "자막 6_0"
+          },
+          {
+            "subtitle": "자막 6_1"
+          },
+          {
+            "subtitle": "자막 6_2"
+          }
+        ]
+      }
+    ],
+    "camera_moving": [
+      {
+        "movingTime": 100,
+        "movingDir": "counselor"
+      },
+      {
+        "movingTime": 200,
+        "movingDir": "screen"
+      }
+    ]
+  }
+
+}

@@ -1,0 +1,73 @@
+{
+  "title": "[무기력, 회피] 아무것도 하고 싶지 않아요",
+  "cardNewsData": {
+    "cardSwitchTimeList": [
+      {
+        "cardNum": 0,
+        "switchTime": "00:00:17",
+        "useStopLipSync": true,
+        "stopLipSyncTimeList": [
+          {
+            "stopTime": "00:00:00",
+            "endTime": "00:00:17"
+          }
+        ]
+      },
+      {
+        "cardNum": 1,
+        "switchTime": "00:01:05",
+        "useStopLipSync": true,
+        "stopLipSyncTimeList": [
+          {
+            "stopTime": "00:01:45",
+            "endTime": "00:01:55"
+          },
+          {
+            "stopTime": "00:02:16",
+            "endTime": "00:02:29"
+          },
+          {
+            "stopTime": "00:02:49",
+            "endTime": "00:02:57"
+          }
+        ]
+      },
+      {
+        "cardNum": 2,
+        "switchTime": "00:03:39",
+        "useStopLipSync": false
+      },
+      {
+        "cardNum": 3,
+        "switchTime": "00:04:47",
+        "useStopLipSync": false
+      },
+      {
+        "cardNum": 4,
+        "switchTime": "00:04:51",
+        "useStopLipSync": false
+      },
+      {
+        "cardNum": 5,
+        "switchTime": "00:05:41",
+        "useStopLipSync": false
+      },
+      {
+        "cardNum": 6,
+        "switchTime": "00:06:40",
+        "useStopLipSync": true,
+        "stopLipSyncTimeList": [
+          {
+            "stopTime": "00:06:44",
+            "endTime": "00:06:57"
+          }
+        ]
+      },
+      {
+        "cardNum": 7,
+        "switchTime": "00:09:41",
+        "useStopLipSync": false
+      }
+    ]
+  }
+}

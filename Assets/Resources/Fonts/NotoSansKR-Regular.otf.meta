@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: a3c6e15dcd921bc4dafa676b38c0b6b7
+timeCreated: 1515571130
+licenseType: Pro
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Noto Sans Korean
+  fontNames:
+  - Noto Sans Korean
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 980d9563b41c1f647b7cda360c823951, type: 3}
+  - {fileID: 12800000, guid: 1f7e43dbb1d16364c8d5be7bd94e2d36, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
